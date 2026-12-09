@@ -70,6 +70,10 @@ zip -r -X ../default-video-speed.zip .
 
 Upload the archive to [addons.mozilla.org](https://addons.mozilla.org/developers/) for signing.
 
+## License
+
+This project is licensed under the [Mozilla Public License 2.0](https://www.mozilla.org/en-US/MPL/2.0/). See [LICENSE](LICENSE).
+
 ## Disclaimer
 
 This add-on is not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
