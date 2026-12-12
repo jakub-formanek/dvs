@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
   "name": "Default Video Speed",
-  "description": "Starts every YouTube video at your chosen playback speed. Collects and sends no data.",
-  "version": "1.0.0",
+  "description": "Starts every YouTube video at your chosen playback speed and, optionally, quality. Collects and sends no data.",
+  "version": "1.1.0",
   "author": "Jakub Formánek",
   "homepage_url": "https://jakub.formanek.name/",
 

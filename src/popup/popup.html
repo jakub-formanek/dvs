@@ -7,8 +7,12 @@
 </head>
 <body>
   <h1>Default video speed</h1>
-  <div id="rates" role="radiogroup" aria-label="Default video speed"></div>
-  <p id="hint">Applies to every new YouTube video. If you change the speed manually while watching, the add-on leaves it alone.</p>
+  <div id="rates" class="grid speed" role="radiogroup" aria-label="Default video speed"></div>
+  <p class="hint">Applies to every new YouTube video. If you change the speed manually while watching, the add-on leaves it alone.</p>
+
+  <h2>Video quality</h2>
+  <div id="qualities" class="grid quality" role="radiogroup" aria-label="Video quality"></div>
+  <p class="hint">Optional. Medium is 480p or the closest lower quality. Tap the selected option again to let YouTube choose.</p>
   <script src="popup.js"></script>
 </body>
 </html>
